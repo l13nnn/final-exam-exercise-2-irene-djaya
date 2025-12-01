@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Row, Col, Typography, Card, List, Skeleton, message, Image, Divider, Tag, Button, Space } from 'antd';
 import { BookOutlined, AppstoreOutlined, ReloadOutlined } from '@ant-design/icons';
-import DashboardCard from './components/DashboardCard';
+import DashboardCard from '../components/DashboardCard';
 
 const { Title, Text } = Typography;
 

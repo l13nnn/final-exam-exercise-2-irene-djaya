@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/router';
 import { Button, Row, Col, Typography, Card, Skeleton, message, Modal, notification, Space } from 'antd';
 import { ArrowLeftOutlined, EditOutlined, DeleteOutlined } from '@ant-design/icons';
-import BookDetailContent from '../components/BookDetailContent';
+import BookDetailContent from '../../components/BookDetailContent';
 import BookEditModal from '../components/BookEditModal';
 
 const { Title } = Typography;

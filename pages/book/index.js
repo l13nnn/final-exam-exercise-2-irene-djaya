@@ -2,7 +2,7 @@ import React, { useState, useMemo, useEffect } from 'react';
 import { Table, Input, Select, Space, Typography, notification, message } from 'antd';
 import { SearchOutlined, FilterOutlined, BookOutlined } from '@ant-design/icons';
 import { useAppContext } from '../../context/AppContext';
-import BookTable from '../components/BookTable';
+import BookTable from '../../components/BookTable';
 
 const { Title } = Typography;
 const { Option } = Select;
